@@ -1,0 +1,32 @@
+[project]
+name = "project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "kenlng1982@163.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "autogen-ext[mcp] (>=0.4.9.3,<0.5.0.0)",
+    "autogen-agentchat (>=0.4.9.2,<0.5.0.0)",
+    "tiktoken (>=0.9.0,<0.10.0)",
+    "ollama (>=0.4.7,<0.5.0)",
+    "termcolor (>=2.5.0,<3.0.0)",
+    "yfinance (>=0.2.55,<0.3.0)",
+    "serpapi (>=0.1.5,<0.2.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "google-search-results (>=2.4.2,<3.0.0)",
+    "mcp-server-fetch (>=2025.1.17,<2026.0.0)",
+    "torch (>=2.6.0,<3.0.0)",
+    "torchvision (>=0.21.0,<0.22.0)",
+    "torchaudio (>=2.6.0,<3.0.0)",
+    "openai (>=1.70.0,<2.0.0)",
+    "aiofiles (>=24.1.0,<25.0.0)",
+    "playwright (>=1.51.0,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
